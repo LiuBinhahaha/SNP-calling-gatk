@@ -1,1 +1,1 @@
-# SNP calling by sention or gatk
+# SNP calling by sentieon or gatk
